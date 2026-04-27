@@ -1,9 +1,0 @@
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/Application.java
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/controller/ItemController.java
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/exception/ErrorResponse.java
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/exception/GlobalExceptionHandler.java
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/exception/ResourceNotFoundException.java
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/model/CreateItemRequest.java
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/model/Item.java
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/model/UpdateItemRequest.java
-/Users/henrik.fredholm/code/hf/aioc/addyosman/agent-skills/oc-spring-test/src/main/java/ai/frehen/ocspringtest/service/ItemService.java
